@@ -1,7 +1,5 @@
 # 南瓜头 · 书记员练习
 
-在线使用：https://yolo-lele.github.io/nanguatou-typing/
-
 根目录 `index.html` 为内嵌全部 CSS、JavaScript、文书和图片的独立网页；可维护源码在 `nanguatou-source.zip` 中。解压后，`node build.cjs standalone.html` 生成内嵌全部资源的独立网页。GitHub Pages 从 `main` 分支根目录自动构建并部署。
 
 ## 练习内容
