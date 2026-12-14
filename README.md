@@ -1,6 +1,18 @@
 # 南瓜头 · 书记员练习
 
-根目录 `index.html` 为内嵌全部 CSS、JavaScript、文书和图片的独立网页；可维护源码在 `nanguatou-source.zip` 中。解压后，`node build.cjs standalone.html` 生成内嵌全部资源的独立网页。GitHub Pages 从 `main` 分支根目录自动构建并部署。
+面向书记员和法律学习者的文书打字与听写练习网页，支持对照练习、限时挑战和练习记录导出。
+
+**在线体验：** [nanguatou.leletool.store](https://nanguatou.leletool.store/)
+
+## 技术栈
+
+- 前端：HTML5、CSS3、原生 JavaScript
+- 语音朗读：浏览器 Web Speech API
+- 构建辅助：Node.js、Python
+- 部署：Ubuntu 24.04、Nginx
+- 应用形态：静态单页，无后端和数据库；练习记录保存在当前浏览器
+
+根目录 `index.html` 是包含全部前端资源的独立网页；可维护源码和文书来源资料见 `nanguatou-source.zip`。解压后运行 `node build.cjs standalone.html` 可生成独立网页。
 
 ## 练习内容
 
