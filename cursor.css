@@ -1,0 +1,13 @@
+/* Hide the native pointer only after the transparent toy image has loaded. */
+#toyCursor { display: none; pointer-events: none; user-select: none; }
+@media (hover: hover) and (pointer: fine) {
+  html.toy-cursor-active, html.toy-cursor-active * { cursor: none !important; }
+  html.toy-cursor-active dialog::backdrop { cursor: none !important; }
+  html.toy-cursor-active #toyCursor {
+    display: block; position: fixed; inset: 0 auto auto 0; width: 48px; height: 48px;
+    padding: 0; margin: 0; border: 0; background: none; border-radius: 0;
+    object-fit: contain; z-index: 2147483647;
+    filter: drop-shadow(0 2px 2px #293b3228);
+    transform: translate3d(var(--pointer-x), var(--pointer-y), 0) translate(-50%, -50%);
+  }
+}

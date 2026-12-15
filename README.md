@@ -12,7 +12,7 @@
 - 部署：Ubuntu 24.04、Nginx
 - 应用形态：静态单页，无后端和数据库；练习记录保存在当前浏览器
 
-根目录 `index.html` 是包含全部前端资源的独立网页；可维护源码和文书来源资料见 `nanguatou-source.zip`。解压后运行 `node build.cjs standalone.html` 可生成独立网页。
+根目录 `index.html` 与 CSS、JavaScript、`assets/` 图片组成静态站点，可由 GitHub Pages 或 Nginx 直接托管。可维护源码和文书来源资料见 `nanguatou-source.zip`；解压后运行 `node build.cjs standalone.html` 可生成便携的单文件版本。
 
 ## 练习内容
 
